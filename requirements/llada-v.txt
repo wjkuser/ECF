@@ -1,0 +1,8 @@
+decord==0.6.0
+einops-exts==0.0.4
+ftfy>=6.2
+open-clip-torch>=2.24
+protobuf>=5
+scikit-learn>=1.2
+shortuuid>=1.0
+tyro>=0.8

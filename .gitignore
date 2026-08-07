@@ -1,0 +1,49 @@
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build products and editor state
+build/
+dist/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local datasets, metadata, models, outputs, and external repositories
+/data/
+/datasets/
+/selected_qa_metadata/
+/dataset_descriptions/
+/dataset_notes/
+/models/
+/checkpoints/
+/outputs/
+/results/
+/logs/
+/third_party/
+/tmp/
+*.log
+
+# Internal research scripts and exploratory material
+/research/
+/analysis/
+/experiments/
+/notebooks/
